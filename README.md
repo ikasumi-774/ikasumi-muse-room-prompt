@@ -2,6 +2,10 @@
 
 Muse（Meta の AI）に渡すと、自分のアバターが部屋の中で生活するスペースを作ってもらえるプロンプトです。ホーム画面のウィジェットにも置けます。
 
+あくまで汎用プロンプトなので修正は各自Museとお願いします<(_ _)>
+
+![作った部屋の例（イカスミのおうち）](screenshot.png)
+
 - 今の版：v1.0（2026-12-07）
 - プロンプト本体：[muse-room-prompt.md](muse-room-prompt.md)（約19,500文字）
 - UI の並びの参考画像：[ui-layout-only-annotated.png](ui-layout-only-annotated.png)（部屋とキャラは描いていない、レイアウト専用の画像）
