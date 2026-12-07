@@ -41,13 +41,15 @@ Layout only; no room or character is drawn in it. The numbers on the left and th
 ## Things to know
 
 - The device throttles widget refreshes. Even if you set 1 minute, it actually refreshes every few minutes
+- Building and adjusting the room uses a lot of Muse usage. I ran out of my weekly limit while working on this
 - The AI chat version uses tokens on every message. The wallpaper (static) version does not
 - Muse generates the images and motion on the spot, so the same prompt gives a slightly different room every time. There is no guarantee you get the same result
 - If Muse's behavior changes, the prompt may stop working well. I fix things when I notice, but not always quickly
 
 ## About the English version
 
-- I wrote and tested the prompt in Japanese. This is a translation of Japanese v1.2, and I have tested the English version far less than the original
+- I wrote and tested the prompt in Japanese. This is a translation of Japanese v1.2. I have not been able to test the English version myself yet, because I ran out of my weekly Muse usage while working on the original. If you try it, please tell me what breaks
+- If the English version misbehaves, the tested one is the Japanese original ([muse-room-prompt.md](muse-room-prompt.md)). You can paste that instead and tell Muse to build the UI and chat in English
 - UI labels, length limits (characters per reply and so on), the news source, and a few examples were adapted for English. The spec is otherwise the same
 - The prompt was written with a lot of back-and-forth with AI (Muse and Claude), and the translation is AI-assisted
 - The change history is in the [Japanese README](README.md)
