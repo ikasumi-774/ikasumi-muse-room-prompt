@@ -17,28 +17,6 @@ This is my test build with the English prompt (2026-12-08). [The room I use ever
 - UI layout reference image: [ui-layout-only-annotated.en.png](ui-layout-only-annotated.en.png) (layout only; no room or character is drawn in it)
 - Made by: ikasumi (X [@ikasumi_works](https://x.com/ikasumi_works) / [ikasumiworks.com](https://ikasumiworks.com/), where I keep my other free tools)
 
-## What it does
-
-- Your avatar walks around the room to match daily-life scenes by time of day (breakfast, work, nap, bedtime, and so on)
-- Tap the floor and it walks there. Tap the character and it reacts
-- You can chat with it inside the room. It remembers the conversation and your name, and answers news questions from real headlines, one at a time
-- The home-screen widget shows the room, clock, current status, and weather
-- Optional extras: affection and snacks, read-aloud voice, seasonal decorations, a randomized furniture layout, scene sync with your avatar, memory sync with your main Muse chat, and a PC wallpaper version
-
-## How to use
-
-1. Open [muse-room-prompt.en.md](muse-room-prompt.en.md) and press the "Copy raw file" button to copy the whole prompt
-2. Rewrite the "Fill-in list" at the top for your own character, room, and region (you do not need to edit the body)
-3. Send everything from the Fill-in list to the end to Muse. Attach the reference image and add one line: "This is a reference image for the UI layout. The character, room, and wording follow the Fill-in list and the body." Muse asks about options such as voice and bonding before it starts. Answer them, or just say "you decide"
-4. If you already have a room Space, paste the whole prompt and say "Update my Space to this spec." It updates the Space while keeping your current room
-5. If you built your room with v1.2 and only want what v1.4 adds, paste the short text under "Updating from v1.2" below
-
-### UI layout reference image
-
-Layout only; no room or character is drawn in it. The numbers on the left and the dashed frame are annotations and do not appear on screen.
-
-![UI layout reference image](ui-layout-only-annotated.en.png)
-
 ## Updating from v1.2 (only what was added)
 
 If you built your room with v1.2, you do not need to paste the whole prompt again. Send Muse only the text in the box below and it adds what v1.4 adds (memory sync with your main Muse chat). Use the copy button at the top right of the box.
@@ -54,6 +32,28 @@ Add only the feature in section 14.6 below to my existing room Space. Do not reb
 - Put only content that is fine to use in the room's chat into the memo (what to call the user, favorite things, recent topics, and so on). Do not put in secrets such as passwords or addresses
 - The wallpaper version (no tokens) does not have this sync (its chat itself is pattern-based). The wallpaper version can remember the bare minimum, such as the name, on its own, but it is not linked to the main chat
 ````
+
+## What it does
+
+- Your avatar walks around the room to match daily-life scenes by time of day (breakfast, work, nap, bedtime, and so on)
+- Tap the floor and it walks there. Tap the character and it reacts
+- You can chat with it inside the room. It remembers the conversation and your name, and answers news questions from real headlines, one at a time
+- The home-screen widget shows the room, clock, current status, and weather
+- Optional extras: affection and snacks, read-aloud voice, seasonal decorations, a randomized furniture layout, scene sync with your avatar, memory sync with your main Muse chat, and a PC wallpaper version
+
+## How to use
+
+1. Open [muse-room-prompt.en.md](muse-room-prompt.en.md) and press the "Copy raw file" button to copy the whole prompt
+2. Rewrite the "Fill-in list" at the top for your own character, room, and region (you do not need to edit the body)
+3. Send everything from the Fill-in list to the end to Muse. Attach the reference image and add one line: "This is a reference image for the UI layout. The character, room, and wording follow the Fill-in list and the body." Muse asks about options such as voice and bonding before it starts. Answer them, or just say "you decide"
+4. If you already have a room Space, paste the whole prompt and say "Update my Space to this spec." It updates the Space while keeping your current room
+5. If you built your room with v1.2 and only want what v1.4 adds, paste the short text under "Updating from v1.2" above
+
+### UI layout reference image
+
+Layout only; no room or character is drawn in it. The numbers on the left and the dashed frame are annotations and do not appear on screen.
+
+![UI layout reference image](ui-layout-only-annotated.en.png)
 
 ## Things to know
 
