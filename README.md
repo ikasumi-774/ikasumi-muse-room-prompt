@@ -1,5 +1,7 @@
 # アバターが生活するスペースを作る汎用プロンプト（Muse 用）
 
+[English version is here](README.en.md)
+
 Muse（Meta の AI）に渡すと、自分のアバターが部屋の中で生活するスペースを作ってもらえるプロンプトです。ホーム画面のウィジェットにも置けます。
 
 今朝の試作版で作った方も、完成版プロンプトを渡すことでアップデートできると思います。
@@ -401,4 +403,4 @@ X の [@ikasumi_works](https://x.com/ikasumi_works) までお願いします。
 
 ## English
 
-A prompt for Muse (Meta's AI) that builds a small room where your avatar lives: it walks around, changes scenes by time of day, chats with you, and shows up in a home-screen widget. The prompt itself is written in Japanese. See [muse-room-prompt.md](muse-room-prompt.md). MIT License.
+An English version is available: [README.en.md](README.en.md) (prompt: [muse-room-prompt.en.md](muse-room-prompt.en.md), UI reference image: [ui-layout-only-annotated.en.png](ui-layout-only-annotated.en.png)). MIT License.
