@@ -8,9 +8,9 @@ It is a general-purpose prompt, so expect to do some fixing by talking to Muse a
 
 **Important: attach the UI layout reference image ([ui-layout-only-annotated.en.png](ui-layout-only-annotated.en.png)) together with the prompt. The UI comes out much more consistently with it.**
 
-![An example room (my squid, Ikasumi)](screenshot.png)
+![An example room built with the English prompt (my squid, Ikasumi)](screenshot.en.png)
 
-The screenshot is from my own room, which was built with the Japanese prompt, so its UI text is in Japanese.
+This is my test build with the English prompt (2026-12-08). [The room I use every day](screenshot.png) was built with the Japanese prompt.
 
 - Current version: v1.2 (2026-12-07)
 - The prompt: [muse-room-prompt.en.md](muse-room-prompt.en.md) (about 53,000 characters)
@@ -41,14 +41,14 @@ Layout only; no room or character is drawn in it. The numbers on the left and th
 ## Things to know
 
 - The device throttles widget refreshes. Even if you set 1 minute, it actually refreshes every few minutes
-- Building and adjusting the room uses a lot of Muse usage. I ran out of my weekly limit while working on this
+- Building and adjusting the room uses a lot of Muse usage
 - The AI chat version uses tokens on every message. The wallpaper (static) version does not
 - Muse generates the images and motion on the spot, so the same prompt gives a slightly different room every time. There is no guarantee you get the same result
 - If Muse's behavior changes, the prompt may stop working well. I fix things when I notice, but not always quickly
 
 ## About the English version
 
-- I wrote and tested the prompt in Japanese. This is a translation of Japanese v1.2. I have not been able to test the English version myself yet, because I ran out of my weekly Muse usage while working on the original. If you try it, please tell me what breaks
+- I wrote and tested the prompt in Japanese. This is a translation of Japanese v1.2. I have done one test build of the English version so far (2026-12-08; the screenshot at the top). If you try it, please tell me what breaks
 - If the English version misbehaves, the tested one is the Japanese original ([muse-room-prompt.md](muse-room-prompt.md)). You can paste that instead and tell Muse to build the UI and chat in English
 - UI labels, length limits (characters per reply and so on), the news source, and a few examples were adapted for English. The spec is otherwise the same
 - The prompt was written with a lot of back-and-forth with AI (Muse and Claude), and the translation is AI-assisted
