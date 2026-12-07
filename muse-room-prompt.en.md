@@ -1,4 +1,4 @@
-# General-purpose prompt for building a Space where your avatar lives (v1.2, English)
+# General-purpose prompt for building a Space where your avatar lives (v1.4, English)
 
 ## How to use
 1. Rewrite the "Fill-in list" below to match your own character, room, and region. (You do not need to edit the body. The body is built from the Fill-in list.)
@@ -235,6 +235,14 @@ Peek at scenes (‹ Prev) [17:00 Tea time v] (Next ›) (Back to now)
 - To make it sound smooth: among the device's voices for that language, automatically prefer high-quality ones (Google / Natural / Neural / Online types). Split the reply by sentence (and at commas for long sentences) and speak the parts in order, with a breath at each sentence end. Treat "..." as a pause, and exclude emoji and URLs from speech. If there are several voices, show a small dropdown to choose the voice (its place is the "Voice type row" in section 12)
 - On phones, speech may only be unlocked by the first tap (the send button or the voice button). It makes no sound before that, so play after the tap, and do not read replies that were missed all together afterward
 - Replies stay short (section 14), so speech stays short too. There is no voice in the widget (it is a still image)
+
+## 14.6 Memory sync with the main chat (optional)
+- The room's AI chat only remembers what was said inside the room. What you talked about in the main chat (your everyday conversations with Muse) is not reflected automatically. To make up for this, keep a storage place on the server for a "things I remember" memo, and include that memo in the chat context (do not explain that the memo exists every time. Use it naturally)
+- Expose a server action that lets the memo be rewritten from outside (example: syncFacts, whose argument is the memo text). Muse in the main chat calls this action when the user asks or from a scheduled task, so it can update the name, favorite things, recent events, and so on as a short bulleted list
+- Propose the periodic sync at build time: if the user wants it, create a scheduled task on the main chat side (examples: every other night, once a week), and each time make a short memo from what the main chat has learned and apply it with syncFacts. Syncing does not erase the chat history, name, or affection
+- The sync can go both ways: at the scheduled task, also read the room's recent chat history, and add what was newly learned in the room (favorite things and events the user talked about in the room) to the main chat's memory. Do not copy the room's whole conversation; pick up only the new things worth keeping, briefly
+- Put only content that is fine to use in the room's chat into the memo (what to call the user, favorite things, recent topics, and so on). Do not put in secrets such as passwords or addresses
+- The wallpaper version (no tokens) does not have this sync (its chat itself is pattern-based). The wallpaper version can remember the bare minimum, such as the name, on its own, but it is not linked to the main chat
 
 ## 15. Home-screen widget
 - Supported sizes: small, medium, and large all show daily life: "room + date, clock, current status, one-liner, weather, and update time (small, 'Updated 9:41')". The clock shows minutes only (no seconds). Do not put chat elements (chips, reply display) in the widget (tapping opens the main view, so chat happens there)
